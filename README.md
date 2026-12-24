@@ -19,13 +19,15 @@ Windows peut afficher un avertissement, parce que l'appli n'est pas signée : «
 - Après 7 games, le boss du chapitre t'attend.
 - La route que tu prends décide où ton camp arrive.
 
-Deux chapitres sont jouables. Au deuxième, ta troupe repart dans la neige, avec de nouveaux ennemis, trois nouveaux boss et le froid à surveiller. La suite viendra.
+L'aventure fait dix chapitres, chacun avec ses ennemis, ses trois boss et sa règle à lui. Compte une centaine de games. Après la fin, la route recommence, plus dure, sans limite.
+
+En chemin, tes champions évoluent, deviennent vétérans, se lient d'amitié ou se détestent. Au camp, tu construis, tu décores, tu donnes des métiers, et tu te défends quand on t'attaque. Il y a aussi des succès, des records, un défi par semaine, et des codes à échanger avec tes potes : visite de camp, même départ, cadeaux et sabotages.
 
 ## Bon à savoir
 
 - Pour voir l'objectif pendant ta game, mets LoL en fenêtré sans bordure. `Ctrl+Alt+R` le cache.
 - Tes parties sont sauvegardées dans `Documents\RuneterraQuest`.
-- L'appli se met à jour toute seule. Tu peux couper ça dans le menu.
+- L'appli se met à jour toute seule. Tu peux couper ça dans le menu, ou forcer avec le bouton « Mise à jour » de l'écran titre.
 - Tu peux mettre tes propres sprites dans le dossier `sprites`, une image par champion.
 
 Runeterra Quest est un projet de fan. Il n'est ni fait ni validé par Riot Games. League of Legends et ses champions appartiennent à Riot Games.
