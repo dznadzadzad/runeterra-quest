@@ -19,7 +19,7 @@ Windows peut afficher un avertissement, parce que l'appli n'est pas signée : «
 - Après 7 games, le boss du chapitre t'attend.
 - La route que tu prends décide où ton camp arrive.
 
-Le chapitre 1 est jouable. La suite viendra.
+Deux chapitres sont jouables. Au deuxième, ta troupe repart dans la neige, avec de nouveaux ennemis, trois nouveaux boss et le froid à surveiller. La suite viendra.
 
 ## Bon à savoir
 
